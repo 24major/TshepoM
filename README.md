@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @24major
+- 👋 Hi, I’m @TshepoM
 - 👀 I’m interested in application development and containers through rancher
 - 🌱 I’m currently learning container development
 - 💞️ I’m looking to collaborate on Rancher and Docker
